@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+
+<html lang="zh-TW">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DBS Future Day 2025 | 進口企業的電商AI加速策略</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<!-- 使用 Inter 搭配 台灣/香港常用的 Noto Sans TC 作為主要字體 -->
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+/* 1. DBS 品牌色與基礎設定 */
+
+:root {
+
+--dbs-red: #ff3333; /* 品牌紅 */
+
+--dbs-black: #050505; /* 背景黑 */
+
+--dbs-dark: #121212; /* 區塊底色 */
+
+--dbs-card-bg: #1a1a1a; /* 卡片背景 */
+
+--dbs-text: #ffffff;
+
+--dbs-gray: #888888;
+
+--border-color: #333333;
+
+--container-width: 1200px;
+
+}
+
+* {
+
+box-sizing: border-box;
+
+margin: 0;
+
+padding: 0;
+
+-webkit-font-smoothing: antialiased;
+
+}
+
+body {
+
+background-color: var(--dbs-black);
+
+color: var(--dbs-text);
+
+font-family: 'Inter', 'Noto Sans TC', sans-serif;
+
+line-height: 1.7;
+
+overflow-x: hidden;
+
+}
+
+/* 響應式工具 */
+
+.container {
+
+max-width: var(--container-width);
+
+margin: 0 auto;
+
+padding: 0 24px;
+
+}
+
+.section-padding {
+
+padding: 120px 0;
+
+}
+
+@media (max-width: 768px) {
+
+.section-padding {
+
+padding: 80px 0;
+
+}
+
+}
+
+.text-red { color: var(--dbs-red); }
+
+.text-gray { color: var(--dbs-gray); }
+
+h1, h2, h3, h4 {
+
+line-height: 1.1;
+
+font-weight: 700;
+
+letter-spacing: -0.02em;
+
+}
+
+/* 按鈕風格 */
+
+.btn {
+
+display: inline-block;
+
+padding: 16px 32px;
+
+background: var(--dbs-red);
+
+color: white;
+
+text-decoration: none;
+
+font-weight: 700;
+
+font-size: 16px;
+
+border-radius: 8px;
+
+transition: all 0.3s ease;
+
+border: 1px solid var(--dbs-red);
+
+text-transform: uppercase;
+
+letter-spacing: 1px;
+
+cursor: pointer;
+
+text-align: center;
+
+}
+
+.btn:hover {
+
+background: transparent;
+
+color: var(--dbs-red);
+
+box-shadow: 0 0 15px rgba(255, 51, 51, 0.5);
+
+}
+
+/* 2. NAVIGATION */
+
+nav {
+
+position: fixed;
+
+top: 0;
+
+left: 0;
+
+width: 100%;
+
+z-index: 1000;
+
+background: rgba(5, 5, 5, 0.85);
+
+backdrop-filter: blur(15px);
+
+border-bottom: 1px solid var(--border-color);
+
+}
+
+.nav-content {
+
+display: flex;
+
+justify-content: space-between;
+
+align-items: center;
+
+height: 80px;
+
+}
+
+.logo {
+
+font-family: 'Inter', sans-serif;
+
+font-weight: 900;
+
+font-size: 26px;
+
+letter-spacing: -1px;
+
+display: flex;
+
+align-items: center;
+
+gap: 5px;
+
+}
+
+.logo span { color: var(--dbs-red); }
+
+.logo i { font-size: 22px; color: white; }
+
+.nav-links a {
+
+color: var(--dbs-text);
+
+text-decoration: none;
+
+font-size: 16px;
+
+margin-left: 30px;
+
+font-weight: 500;
+
+position: relative;
+
+transition: color 0.3s;
+
+}
+
+.nav-links a:hover {
+
+color: var(--dbs-red);
+
+}
+
+/* 3. HERO SECTION */
+
+.hero {
+
+min-height: 100vh;
+
+display: flex;
+
+align-items: center;
+
+position: relative;
+
+/* 圖片代理：AI、電商、數據 */
+
+background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('https://placehold.co/1920x1080/1a1a1a/cccccc?text=DBS+FUTURE+DAY+2025+AI+%26+E-COMMERCE+STRATEGY');
+
+background-size: cover;
+
+background-position: center;
+
+padding-top: 100px;
+
+}
+
+.hero::after {
+
+content: '';
+
+position: absolute;
+
+bottom: 0;
+
+left: 0;
+
+width: 100%;
+
+height: 200px;
+
+background: linear-gradient(to top, var(--dbs-black), transparent);
+
+}
+
+.hero-content {
+
+position: relative;
+
+z-index: 2;
+
+max-width: 900px;
+
+padding: 80px 0;
+
+}
+
+.hero-label {
+
+display: inline-block;
+
+border: 1px solid var(--dbs-red);
+
+color: var(--dbs-red);
+
+padding: 8px 16px;
+
+font-size: 16px;
+
+font-weight: 600;
+
+margin-bottom: 30px;
+
+letter-spacing: 2px;
+
+background: rgba(255, 51, 51, 0.1);
+
+border-radius: 50px;
+
+}
+
+.hero-title {
+
+font-size: clamp(48px, 6vw, 96px);
+
+margin-bottom: 24px;
+
+font-weight: 900;
+
+text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+
+}
+
+.hero-subtitle {
+
+font-size: 22px;
+
+color: #ccc;
+
+margin-bottom: 40px;
+
+max-width: 700px;
+
+border-left: 4px solid var(--dbs-red);
+
+padding-left: 24px;
+
+font-weight: 300;
+
+}
+
+.hero-meta {
+
+display: flex;
+
+flex-wrap: wrap;
+
+gap: 40px;
+
+margin-bottom: 50px;
+
+font-size: 18px;
+
+font-weight: 500;
+
+color: #ccc;
+
+}
+
+.hero-meta div {
+
+display: flex;
+
+align-items: center;
+
+gap: 12px;
+
+}
+
+.hero-meta i { color: var(--dbs-red); }
+
+/* 4. CONCEPT SECTION (活動核心價值) */
+
+.section-title {
+
+font-size: clamp(32px, 4vw, 56px);
+
+text-align: center;
+
+margin-bottom: 20px;
+
+font-weight: 900;
+
+}
+
+.section-title span {
+
+color: var(--dbs-red);
+
+}
+
+.section-subtitle {
+
+text-align: center;
+
+font-size: 18px;
+
+color: var(--dbs-gray);
+
+margin-bottom: 80px;
+
+max-width: 800px;
+
+margin-left: auto;
+
+margin-right: auto;
+
+}
+
+.concept-grid {
+
+display: grid;
+
+grid-template-columns: repeat(3, 1fr);
+
+gap: 30px;
+
+}
+
+.concept-card {
+
+background: var(--dbs-card-bg);
+
+border: 1px solid var(--border-color);
+
+padding: 40px;
+
+border-radius: 12px;
+
+transition: all 0.3s ease;
+
+}
+
+.concept-card:hover {
+
+border-color: var(--dbs-red);
+
+box-shadow: 0 10px 30px rgba(255, 51, 51, 0.15);
+
+}
+
+.concept-icon {
+
+font-size: 40px;
+
+color: var(--dbs-red);
+
+margin-bottom: 24px;
+
+width: 60px;
+
+height: 60px;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+background: rgba(255, 51, 51, 0.08);
+
+border-radius: 8px;
+
+}
+
+.concept-title {
+
+font-size: 28px;
+
+margin-bottom: 16px;
+
+font-weight: 700;
+
+}
+
+.concept-text {
+
+color: #ccc;
+
+font-size: 16px;
+
+}
+
+/* 5. AGENDA SECTION (議程) */
+
+.agenda-grid {
+
+display: grid;
+
+grid-template-columns: 1fr;
+
+gap: 30px;
+
+max-width: 900px;
+
+margin: 0 auto;
+
+}
+
+.agenda-item {
+
+display: flex;
+
+align-items: center;
+
+background: var(--dbs-dark);
+
+border: 1px solid var(--border-color);
+
+padding: 20px 30px;
+
+border-radius: 8px;
+
+transition: all 0.3s ease;
+
+}
+
+.agenda-item:hover {
+
+border-color: var(--dbs-red);
+
+box-shadow: 0 0 15px rgba(255, 51, 51, 0.2);
+
+}
+
+.agenda-time {
+
+font-family: 'Inter', sans-serif;
+
+font-size: 20px;
+
+font-weight: 800;
+
+color: var(--dbs-red);
+
+flex-shrink: 0;
+
+width: 120px;
+
+}
+
+.agenda-details {
+
+flex-grow: 1;
+
+}
+
+.agenda-title {
+
+font-size: 20px;
+
+font-weight: 600;
+
+margin-bottom: 5px;
+
+}
+
+.agenda-speaker {
+
+font-size: 16px;
+
+color: var(--dbs-gray);
+
+font-weight: 400;
+
+}
+
+/* 6. SPEAKERS SECTION (講者) */
+
+.speakers-grid {
+
+display: grid;
+
+grid-template-columns: repeat(4, 1fr);
+
+gap: 30px;
+
+}
+
+.speaker-card {
+
+background: var(--dbs-card-bg);
+
+border: 1px solid var(--border-color);
+
+border-radius: 12px;
+
+overflow: hidden;
+
+text-align: center;
+
+padding-bottom: 30px;
+
+transition: transform 0.3s ease;
+
+}
+
+.speaker-card:hover {
+
+transform: translateY(-8px);
+
+border-color: var(--dbs-red);
+
+}
+
+.speaker-photo {
+
+width: 100%;
+
+height: 250px;
+
+object-fit: cover;
+
+/* 保持專業風格，增加對比度 */
+
+filter: grayscale(20%) contrast(110%);
+
+transition: filter 0.3s;
+
+}
+
+.speaker-card:hover .speaker-photo {
+
+filter: grayscale(0%) contrast(100%);
+
+}
+
+.speaker-info {
+
+padding: 20px 15px 0;
+
+}
+
+.speaker-name {
+
+font-size: 24px;
+
+font-weight: 700;
+
+margin-bottom: 5px;
+
+}
+
+.speaker-role {
+
+font-size: 16px;
+
+color: var(--dbs-red);
+
+font-weight: 500;
+
+margin-bottom: 10px;
+
+}
+
+.speaker-topic {
+
+font-size: 15px;
+
+color: #ccc;
+
+font-weight: 300;
+
+}
+
+/* 新增：星展銀行佔位卡片樣式 */
+
+.speaker-card.dbs-placeholder {
+
+background: var(--dbs-dark);
+
+border: 1px dashed var(--dbs-gray);
+
+display: flex;
+
+flex-direction: column;
+
+justify-content: center;
+
+align-items: center;
+
+height: 100%;
+
+padding: 30px;
+
+color: var(--dbs-gray);
+
+cursor: default;
+
+transition: none;
+
+}
+
+.speaker-card.dbs-placeholder:hover {
+
+transform: none;
+
+border-color: var(--dbs-gray);
+
+}
+
+.speaker-card.dbs-placeholder .speaker-photo-placeholder {
+
+width: 120px;
+
+height: 120px;
+
+background: #222;
+
+border-radius: 50%;
+
+margin-bottom: 15px;
+
+display: grid;
+
+place-items: center;
+
+font-size: 40px;
+
+}
+
+/* 7. VENUE SECTION */
+
+.venue-grid {
+
+display: grid;
+
+grid-template-columns: 1fr 1fr;
+
+gap: 50px;
+
+align-items: center;
+
+max-width: 1000px;
+
+margin: 0 auto;
+
+}
+
+.venue-map-placeholder {
+
+height: 400px;
+
+background: var(--dbs-dark);
+
+border: 1px solid var(--border-color);
+
+display: grid;
+
+place-items: center;
+
+border-radius: 12px;
+
+}
+
+.venue-info h3 {
+
+font-size: 36px;
+
+margin-bottom: 20px;
+
+}
+
+.venue-info p {
+
+margin-bottom: 10px;
+
+font-size: 18px;
+
+}
+
+/* 8. FOOTER */
+
+footer {
+
+background: var(--dbs-dark);
+
+border-top: 1px solid var(--border-color);
+
+padding: 40px 0;
+
+font-size: 14px;
+
+color: var(--dbs-gray);
+
+text-align: center;
+
+}
+
+/* 9. RESPONSIVENESS */
+
+@media (max-width: 1024px) {
+
+.speakers-grid {
+
+grid-template-columns: repeat(2, 1fr);
+
+}
+
+}
+
+@media (max-width: 768px) {
+
+.nav-links {
+
+display: none; /* 隱藏導覽列連結在手機版 */
+
+}
+
+.hero-title {
+
+font-size: clamp(40px, 10vw, 70px);
+
+}
+
+.hero-meta {
+
+flex-direction: column;
+
+gap: 20px;
+
+}
+
+.concept-grid {
+
+grid-template-columns: 1fr;
+
+}
+
+.speakers-grid {
+
+grid-template-columns: 1fr;
+
+}
+
+.venue-grid {
+
+grid-template-columns: 1fr;
+
+}
+
+.venue-map-placeholder {
+
+order: 1; /* 地圖在上 */
+
+}
+
+.venue-info {
+
+order: 2; /* 資訊在下 */
+
+}
+
+}
+
+@media (max-width: 480px) {
+
+.btn {
+
+width: 100%;
+
+padding: 14px 20px;
+
+}
+
+.agenda-item {
+
+flex-direction: column;
+
+align-items: flex-start;
+
+}
+
+.agenda-time {
+
+margin-bottom: 5px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- 導覽列 -->
+
+<nav>
+
+<div class="container nav-content">
+
+<a href="#hero" class="logo">
+
+<i class="fa-solid fa-gem"></i>
+
+DBS <span>FUTURE</span> DAY
+
+</a>
+
+<div class="nav-links">
+
+<a href="#concept">活動主題</a>
+
+<a href="#agenda">活動議程</a>
+
+<a href="#speakers">豪華講者</a>
+
+<a href="#venue">報名資訊</a>
+
+</div>
+
+<a href="#venue" class="btn" style="padding: 10px 20px; font-size: 14px;">立即報名</a>
+
+</div>
+
+</nav>
+
+<!-- 1. HERO SECTION (活動主視覺) -->
+
+<section id="hero" class="hero">
+
+<div class="container hero-content">
+
+<span class="hero-label">DBS 2025 進口企業策略峰會</span>
+
+<h1 class="hero-title">
+
+進口企業的<br>
+
+電商<span class="text-red">AI</span>加速策略
+
+</h1>
+
+<p class="hero-subtitle">
+
+專為資本額8000萬以下進口企業主量身打造，
+
+掌握跨境電商轉型D2C關鍵，運用AI與數位金融工具實現營運倍增。
+
+</p>
+
+<div class="hero-meta">
+
+<div><i class="fa-regular fa-calendar-alt"></i> 12/30 (一)</div>
+
+<div><i class="fa-regular fa-clock"></i> 13:30 - 16:00</div>
+
+<div><i class="fa-solid fa-location-dot"></i> DBS 內湖總公司 Social Hub 10F</div>
+
+</div>
+
+<a href="#venue" class="btn">立即搶佔席位</a>
+
+</div>
+
+</section>
+
+<!-- 2. CONCEPT SECTION (活動核心價值) -->
+
+<section id="concept" class="section-padding">
+
+<div class="container">
+
+<h2 class="section-title">活動三大核心<span class="text-red">價值</span></h2>
+
+<p class="section-subtitle">
+
+我們深知進口企業在數位轉型中的痛點。本活動聚焦於「品牌一體化、智權防護、金融效率」三大面向，為您提供最直接、可落地的成長策略。
+
+</p>
+
+<div class="concept-grid">
+
+<div class="concept-card">
+
+<div class="concept-icon"><i class="fa-solid fa-robot"></i></div>
+
+<h3 class="concept-title">AI x 電商營運</h3>
+
+<p class="concept-text">
+
+從基礎的 Shopify 平台建置，到進階的 AI 輔助行銷、物流排程優化。
+
+讓企業主能輕鬆利用最新科技，減少人力成本，提升電商轉換率。
+
+</p>
+
+</div>
+
+<div class="concept-card">
+
+<div class="concept-icon"><i class="fa-solid fa-shield-halved"></i></div>
+
+<h3 class="concept-title">智權與品牌防護</h3>
+
+<p class="concept-text">
+
+進口代理品牌最害怕的商標爭議與侵權問題。
+
+由專業智權顧問親自解析，教您如何做好跨國商標佈局，保護品牌資產。
+
+</p>
+
+</div>
+
+<div class="concept-card">
+
+<div class="concept-icon"><i class="fa-solid fa-wallet"></i></div>
+
+<h3 class="concept-title">數位金融加速</h3>
+
+<p class="concept-text">
+
+星展銀行 Globesend 跨境匯款 App 專為中小企業設計，
+
+以極低匯損與手續費，加速資金周轉，讓您專注於市場拓展。
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- 3. AGENDA SECTION (議程) -->
+
+<section id="agenda" class="section-padding" style="background-color: var(--dbs-dark);">
+
+<div class="container">
+
+<h2 class="section-title" style="margin-bottom: 60px;">活動<span class="text-red">議程</span></h2>
+
+<div class="agenda-grid">
+
+<div class="agenda-item">
+
+<div class="agenda-time">13:30</div>
+
+<div class="agenda-details">
+
+<div class="agenda-title">來賓報到 / 領取專屬胸章</div>
+
+<div class="agenda-speaker">Registration & Networking</div>
+
+</div>
+
+</div>
+
+<div class="agenda-item">
+
+<div class="agenda-time">14:10</div>
+
+<div class="agenda-details">
+
+<div class="agenda-title text-red">Keynote: 進口中小企業的電商成長策略</div>
+
+<div class="agenda-speaker">Emma Tan (樂禾數位科技 | 品牌策略顧問)</div>
+
+</div>
+
+</div>
+
+<div class="agenda-item">
+
+<div class="agenda-time">14:35</div>
+
+<div class="agenda-details">
+
+<div class="agenda-title text-red">Keynote: 進口代理品牌必做的商標防護</div>
+
+<div class="agenda-speaker">莊詔任 (已新智權 | 負責人)</div>
+
+</div>
+
+</div>
+
+<div class="agenda-item">
+
+<div class="agenda-time">14:55</div>
+
+<div class="agenda-details">
+
+<div class="agenda-title text-red">Keynote: B2B/B2C/D2C的電商平台模組與行銷工具</div>
+
+<div class="agenda-speaker">Felix Chen (Shopify | 資深顧問)</div>
+
+</div>
+
+</div>
+
+<div class="agenda-item">
+
+<div class="agenda-time">15:15</div>
+
+<div class="agenda-details">
+
+<div class="agenda-title text-red">Keynote: 電商物流的營運解方</div>
+
+<div class="agenda-speaker">何科均 Kent He (泰電國際 | 負責人)</div>
+
+</div>
+
+</div>
+
+<div class="agenda-item">
+
+<div class="agenda-time">15:35</div>
+
+<div class="agenda-details">
+
+<div class="agenda-title text-red">星展銀行 Globesend 跨境匯款 App 解決方案</div>
+
+<div class="agenda-speaker">星展銀行 (數位金融團隊)</div>
+
+</div>
+
+</div>
+
+<div class="agenda-item" style="border-left: 4px solid var(--dbs-gray); border-color: var(--dbs-gray);">
+
+<div class="agenda-time">16:00</div>
+
+<div class="agenda-details">
+
+<div class="agenda-title">自由交流與問卷填寫 (兌換專屬小禮物)</div>
+
+<div class="agenda-speaker">Networking & Gift Exchange</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- 4. SPEAKERS SECTION (豪華講者) -->
+
+<section id="speakers" class="section-padding">
+
+<div class="container">
+
+<h2 class="section-title">豪華<span class="text-red">講者</span>陣容</h2>
+
+<p class="section-subtitle">
+
+集結台灣數位行銷、智權法律、國際物流與金融科技四大領域頂尖專家，為您的企業提供最全面的解決方案。
+
+</p>
+
+<div class="speakers-grid">
+
+<!-- 講者 1: Emma Tan (樂禾數位科技) - 已補上模擬照片 -->
+
+<div class="speaker-card">
+
+<img src="./emma.png" alt="Emma Tan 樂禾數位科技 品牌策略顧問" class="speaker-photo" onerror="this.onerror=null;this.src='https://placehold.co/400x400/3c3c3c/ffffff?text=Emma+Tan%0A圖片載入失敗';" />
+
+<div class="speaker-info">
+
+<h3 class="speaker-name">Emma Tan</h3>
+
+<p class="speaker-role">樂禾數位科技 | 品牌策略顧問</p>
+
+<p class="speaker-topic">進口中小企業的電商成長策略</p>
+
+<p class="text-gray" style="font-size: 14px; margin-top: 10px;">
+
+13年數位電商經驗，曾任職 Yahoo!, Intel, 91APP 等。專長品牌一體化與營運優化。
+
+</p>
+
+</div>
+
+</div>
+
+<!-- 講者 2: 莊詔任 Joe (已新智權) - 已補上模擬照片 -->
+
+<div class="speaker-card">
+
+<img src="./stanley.png" alt="莊詔任 已新智權 負責人" class="speaker-photo" onerror="this.onerror=null;this.src='https://placehold.co/400x400/4c4c4c/ffffff?text=莊詔任+Joe%0A圖片載入失敗';" />
+
+<div class="speaker-info">
+
+<h3 class="speaker-name">莊詔任 Joe</h3>
+
+<p class="speaker-role">已新智權 | 負責人</p>
+
+<p class="speaker-topic">進口代理品牌必做的商標防護</p>
+
+<p class="text-gray" style="font-size: 14px; margin-top: 10px;">
+
+專精於中小企業智慧財產權戰略佈局，透過實戰案例解析商標侵權危機。
+
+</p>
+
+</div>
+
+</div>
+
+<!-- 講者 3: Felix Chen (Shopify) - 已補上模擬照片 -->
+
+<div class="speaker-card">
+
+<img src="./felix.jpeg" alt="Felix Chen Shopify 資深顧問" class="speaker-photo" onerror="this.onerror=null;this.src='https://placehold.co/400x400/5c5c5c/ffffff?text=Felix+Chen%0A圖片載入失敗';" />
+
+<div class="speaker-info">
+
+<h3 class="speaker-name">Felix Chen</h3>
+
+<p class="speaker-role">Shopify | 資深顧問</p>
+
+<p class="speaker-topic">B2B/B2C/D2C的電商平台模組與行銷工具</p>
+
+<p class="text-gray" style="font-size: 14px; margin-top: 10px;">
+
+深入解析 Shopify 生態系，協助企業快速搭建品牌官網並串接金物流。
+
+</p>
+
+</div>
+
+</div>
+
+<!-- 講者 4: 何科均 Kent He (泰電國際) - 已補上模擬照片 -->
+
+<div class="speaker-card">
+
+<img src="./kent.png" alt="何科均 Kent He 泰電國際 負責人" class="speaker-photo" onerror="this.onerror=null;this.src='https://placehold.co/400x400/6c6c6c/ffffff?text=何科均+Kent+He%0A圖片載入失敗';" />
+
+<div class="speaker-info">
+
+<h3 class="speaker-name">何科均 Kent He</h3>
+
+<p class="speaker-role">泰電國際 | 負責人</p>
+
+<p class="speaker-topic">電商物流的營運解方</p>
+
+<p class="text-gray" style="font-size: 14px; margin-top: 10px;">
+
+專注於跨境電商物流解決方案，提供從倉儲到最後一哩路的運營策略。
+
+</p>
+
+</div>
+
+</div>
+
+<!-- 講者 5: 星展銀行 (預留空白) -->
+
+<!-- 由於議程中有星展銀行，但講者未定，在此新增一個預留位卡片，以便後續更新 -->
+
+<div class="speaker-card dbs-placeholder" style="grid-column: span 4 / span 4;">
+
+<div class="speaker-photo-placeholder">
+
+<i class="fa-solid fa-user-tie"></i>
+
+</div>
+
+<div class="speaker-info" style="padding: 0;">
+
+<h3 class="speaker-name" style="font-size: 20px;">星展銀行 代表 (待定)</h3>
+
+<p class="speaker-role" style="color: var(--dbs-gray); margin-bottom: 0;">數位金融團隊</p>
+
+<p class="speaker-topic" style="font-size: 14px; color: var(--dbs-gray); margin-top: 10px;">
+
+將分享 Globesend 跨境匯款 App 解決方案。
+
+</p>
+
+</div>
+
+</div>
+
+<!-- 由於設計為四位，我將把星展銀行代表卡片移到下一排，並讓它佔滿一整行，作為特別備註 -->
+
+<style>
+
+/* 調整 speaker-grid 佈局以容納第5張佔位卡片 */
+
+.speakers-grid {
+
+grid-template-columns: repeat(4, 1fr);
+
+gap: 30px;
+
+}
+
+/* 在響應式佈局中，讓星展卡片在新的一行佔滿 */
+
+@media (min-width: 1025px) {
+
+.speaker-card.dbs-placeholder {
+
+grid-column: 1 / 5;
+
+min-height: 200px; /* 確保佔位卡片在非手機版時有足夠高度 */
+
+}
+
+}
+
+@media (max-width: 1024px) {
+
+.speaker-card.dbs-placeholder {
+
+grid-column: 1 / 3;
+
+min-height: 200px;
+
+}
+
+}
+
+@media (max-width: 768px) {
+
+.speaker-card.dbs-placeholder {
+
+grid-column: 1 / 2;
+
+}
+
+}
+
+</style>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- 5. VENUE & REGISTRATION SECTION (場地與報名) -->
+
+<section id="venue" class="section-padding" style="background-color: var(--dbs-dark);">
+
+<div class="container">
+
+<h2 class="section-title">活動地點與<span class="text-red">報名</span></h2>
+
+<p class="section-subtitle">
+
+席次有限，請盡速完成報名程序，確保您的席位。
+
+</p>
+
+<div class="venue-grid">
+
+<div class="venue-info">
+
+<h3>星展銀行內湖總公司</h3>
+
+<p>
+
+<i class="fa-solid fa-map-pin text-red" style="margin-right: 10px;"></i>
+
+<strong>地點:</strong> 台北市內湖區瑞光路 (詳細地址將於邀請函中提供)
+
+</p>
+
+<p>
+
+<i class="fa-solid fa-bus text-red" style="margin-right: 10px;"></i>
+
+<strong>交通:</strong> 鄰近捷運文湖線 (詳細資訊將於報名成功後提供)
+
+</p>
+
+<p style="margin-top: 20px; color: #ccc;">
+
+本次活動為付費報名，確保高品質的內容與舒適的體驗。報名費用請見下方連結。
+
+</p>
+
+<div style="margin-top: 40px;">
+
+<!-- 報名連結 Placeholder -->
+
+<a href="#" class="btn" target="_blank" rel="noopener noreferrer">立即報名（點此進入活動通）</a>
+
+</div>
+
+</div>
+
+<div class="venue-map-placeholder">
+
+<div style="text-align: center; color: var(--dbs-gray);">
+
+<i class="fa-solid fa-map-location-dot" style="font-size: 40px; margin-bottom: 15px;"></i>
+
+<p>DBS內湖總公司 Social Hub 10F</p>
+
+<p>地圖載入區 (Placeholder)</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- 6. FOOTER -->
+
+<footer>
+
+<div class="container">
+
+<p>&copy; 2025 DBS Bank. All Rights Reserved. | 進口企業的電商AI加速策略峰會</p>
+
+</div>
+
+</footer>
+
+</body>
+
+</html>
